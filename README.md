@@ -4,9 +4,10 @@
 
 A free, searchable library of practice patient cases for standardized patient (SP) encounters, OSCEs (Objective Structured Clinical Examinations) and simulation. Each case is matched to the conditions with the highest disease burden in the eleven partner countries of the [Majid Sadigh MD Global Health Academy](https://www.theglobalhealthacademy.org): Armenia, Botswana, Dominican Republic, India, Jamaica, Philippines, Thailand, Uganda, Vietnam, Zimbabwe and the United States (including Puerto Rico).
 
-- 1,422 cases: 1,124 from MedEdPORTAL and 298 from 65 other free sources (WHO training courses, simulation journals, open-access case reports and others).
+- 1,476 cases: 1,124 from MedEdPORTAL and 352 from 77 other free sources (WHO training courses, simulation journals, open-access case reports and others).
 - Search by condition, browse by country, or see where cases are missing.
 - Every link, title and figure was checked on 29 September 2026. The Sources tab in the page shows how.
+- The 54 cases and 12 sources added on 10 December 2026 were checked on that date. For each case, the license was read in its Europe PMC or PubMed Central record or on the publisher's page, and the link was opened by script (5 pages on cdc.gov and academic.oup.com block scripts and returned HTTP 403). The license statements of the new sources were read on their own sites on 9 December 2026, or in the Directory of Open Access Journals where noted. The new cases are CC BY or US public domain; two new WHO courses are CC BY-NC-SA 3.0 IGO. These entries do not carry the "Link verified" badge of the September check.
 
 Built for the 5th Annual Global Health Conference, Southbury, Connecticut, September 2026.
 

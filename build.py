@@ -97,8 +97,8 @@ for a in alt_cases:
     a["id"] = "alt-" + a["id"]
     cases.append(a)
 sources = [{"id":"mededportal","name":"MedEdPORTAL","publisher":"Association of American Medical Colleges (AAMC)","url":"https://www.mededportal.org",
-  "type":"journal","access":"open","license":"CC BY-NC-SA 4.0 or CC BY (per publication)","sp_ready":"yes",
-  "trust_note":"Peer-reviewed, PubMed-indexed open-access journal of teaching materials. Each publication ships the facilitator guide, SP case and checklists.",
+  "type":"journal","access":"open","license":"Set per publication: about half are CC BY or CC BY-SA, about half are CC BY-NC, CC BY-NC-SA or CC BY-NC-ND. Check each item before reuse.","sp_ready":"yes",
+  "trust_note":"Peer-reviewed, PubMed-indexed open-access journal of teaching materials. Each publication ships the facilitator guide, SP case and checklists. License note (Europe PMC license tags, read 9 December 2026): of 1,254 publications, 620 are CC BY and 9 are CC BY-SA, which allow adaptation and any use with credit; 311 are CC BY-NC-SA, 277 are CC BY-NC and 31 are CC BY-NC-ND, which do not allow commercial use or, for ND, adapted versions; 6 have no license tag. The license is on each publication's page and in its PubMed Central record.",
   "brief":"The largest free, peer-reviewed library of standardized patient cases, OSCE stations and simulation scenarios. Written mostly for US programs.","best_for":[]}] + alt_sources
 
 # ---- plain-language expansion of abbreviations (not applied to official titles) ----
