@@ -5493,5 +5493,1018 @@
   "brief": "An animated story follows Michael, a 14-year-old Aboriginal boy, and his Aunty Mary when he sees the doctor with a sore knee and fever and acute rheumatic fever is suspected. Learners follow his journey through diagnosis and penicillin treatment and the health worker's support role.",
   "sp_ready": "partial",
   "learners": "First Nations health workers and practitioners, primary care clinicians"
+ },
+ {
+  "id": "altuncekic-2022-brucellosis-spine-turkey",
+  "title": "Brucellosis with rare complications and review of diagnostic tests: a case report",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9801570/",
+  "year": 2022,
+  "authors": "Altunçekiç Yildirim A, et al.",
+  "conditions": [
+   "brucellosis",
+   "low-back-pain"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 17-year-old girl from a livestock family in Turkey has a month of night fever, abdominal pain and low back pain, and was first treated for a urinary infection and a disc problem. Learners take an animal and raw milk exposure history and look for spinal complications when treatment does not work.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "yildiz-2026-fulminant-brucellosis-goat-farmer-turkey",
+  "title": "Fulminant Brucella melitensis Infection Presenting With Severe Cholestatic Hepatitis, Acute Kidney Injury, and Disseminated Intravascular Coagulation: A Case Report",
+  "source_id": "pmc",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544422/",
+  "year": 2026,
+  "authors": "Yıldız F, et al.",
+  "conditions": [
+   "brucellosis",
+   "acute-kidney-injury",
+   "sepsis"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY 4.0 (Case Reports in Infectious Diseases)",
+  "brief": "A 54-year-old man in Turkey who keeps goats and drinks their raw milk has 4 days of right upper abdominal pain, jaundice and itching, with a large liver and spleen. Learners work up fever with jaundice, take blood cultures and manage a rare severe form of brucellosis.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "shrestha-2024-brucellosis-sacroiliitis-nepal",
+  "title": "Chronic brucellosis with sacroiliitis: A case report",
+  "source_id": "clinical-case-reports",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548956/",
+  "year": 2024,
+  "authors": "Shrestha B, et al.",
+  "conditions": [
+   "brucellosis",
+   "low-back-pain"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 41-year-old woman in Nepal who farms goats has 4 months of fever, low back pain and joint pain. Learners link chronic back pain to animal exposure and plan combined antibiotic treatment.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "dourado-2025-brucellosis-fresh-cheese-portugal",
+  "title": "Brucellosis, the Forgotten Endemic: A Clinical Case Report",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11840792/",
+  "year": 2025,
+  "authors": "Dourado A, et al.",
+  "conditions": [
+   "brucellosis",
+   "low-back-pain"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 41-year-old woman in northeast Portugal comes to emergency care with 3 to 4 weeks of low back pain and weight loss after eating homemade fresh cheese. Learners ask about unpasteurized dairy food, order the screening blood tests and follow a patient who gets worse on two antibiotics.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "govindani-2025-neurocysticercosis-seizures-anxiety-india",
+  "title": "Frontal Lobe Neurocysticercosis Presenting With Seizures and Anxiety: A Case Report Highlighting Radiological-Psychological Dimensions",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12709088/",
+  "year": 2025,
+  "authors": "Govindani NP, Gaikwad HM",
+  "conditions": [
+   "neurocysticercosis",
+   "seizure-epilepsy",
+   "anxiety"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 20-year-old man from rural central India has had seizures 2 to 3 times a month for 6 months, with anxiety, and no blood test for the parasite is available locally. Learners assess a first presentation of repeated seizures and plan antiparasitic, steroid and antiseizure treatment with counseling.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "subramaniam-2025-neurocysticercosis-status-epilepticus",
+  "title": "Neurocysticercosis Presenting as Status Epilepticus",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12360405/",
+  "year": 2025,
+  "authors": "Subramaniam V, Houck J",
+  "conditions": [
+   "neurocysticercosis",
+   "seizure-epilepsy"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Emergency trainees, medical students",
+  "license": "CC BY 4.0",
+  "brief": "A 26-year-old woman who moved from Nepal to the United States 2 years before has 5 seizures in a row at home after a day of headache. Learners stop the seizures, ask about country of origin and check the eyes before they start antiparasitic treatment.",
+  "sp_ready": "partial",
+  "learners": "Emergency trainees, medical students"
+ },
+ {
+  "id": "shrestha-2019-disseminated-neurocysticercosis-nepal",
+  "title": "Disseminated neurocysticercosis with bilateral papilledema: a case report",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6749648/",
+  "year": 2019,
+  "authors": "Shrestha R, Shrestha AK",
+  "conditions": [
+   "neurocysticercosis",
+   "headache-migraine"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 22-year-old plumber in Nepal who eats wild pork has a month of headache and falling vision, and has had skin nodules for a year. Learners connect headache, eye signs and skin lumps and treat raised pressure in the head before they give antiparasitic drugs.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "segala-2022-neurocysticercosis-oyam-uganda",
+  "title": "Neurocysticercosis in Low- and Middle-Income Countries, a Diagnostic Challenge from Oyam District, Uganda",
+  "source_id": "infect-dis-rep",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326654/",
+  "year": 2022,
+  "authors": "Segala FV, et al.",
+  "conditions": [
+   "neurocysticercosis",
+   "seizure-epilepsy"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY",
+  "brief": "A 73-year-old woman is admitted to a rural hospital in northern Uganda with seizures and a growing inability to walk, and a brain CT scan shows neurocysticercosis. Learners work up new seizures in an older adult and decide when to refer for a scan in a low-resource setting.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "ahamed-2026-lymphatic-filariasis-diabetes-india",
+  "title": "When diabetes meets a neglected tropical disease: chronic lymphatic filariasis due to Wuchereria bancrofti - a case report",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13551805/",
+  "year": 2026,
+  "authors": "Ahamed VPA, et al.",
+  "conditions": [
+   "lymphatic-filariasis",
+   "diabetes"
+  ],
+  "setting": "community",
+  "format": "case-report",
+  "learner": "Primary care trainees, nurses, community health workers",
+  "license": "CC BY 4.0",
+  "brief": "A 75-year-old farmer with type 2 diabetes in Maharashtra, India, has had right leg swelling for 7 years and comes to a village health camp with 2 days of fever and scrotal swelling. Learners examine chronic limb swelling, treat an acute attack and teach limb hygiene together with diabetes care.",
+  "sp_ready": "partial",
+  "learners": "Primary care trainees, nurses, community health workers"
+ },
+ {
+  "id": "anjani-2025-lymphatic-filariasis-student-indonesia",
+  "title": "A Triple Regimen as an Alternative Treatment for Lymphatic Filariasis in a Non-endemic Area in Indonesia: A Case Report",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534172/",
+  "year": 2025,
+  "authors": "Anjani A, Asdie RH",
+  "conditions": [
+   "lymphatic-filariasis"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 19-year-old male student in Indonesia has had swelling of both legs for 4 years, with skin folds and rough skin changes, and the parasite is seen on a blood smear. Learners grade the leg swelling, choose a drug plan when the usual drug is not available and check the response.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "adeleke-2019-filarial-chyluria-sierra-leone",
+  "title": "Parasitic chyluria in a 72-year-old Sierra Leonean woman: A case report",
+  "source_id": "pmc",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852582/",
+  "year": 2019,
+  "authors": "Adeleke AA",
+  "conditions": [
+   "lymphatic-filariasis"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Primary care trainees, clinical officers",
+  "license": "CC BY 4.0 (African Journal of Primary Health Care & Family Medicine)",
+  "brief": "A 72-year-old widow from a village in Sierra Leone has had milky urine for 6 months with weakness and weight loss, and was treated several times for a urinary infection. Learners think of a parasitic cause when repeated antibiotics fail and treat with the drugs that are in stock.",
+  "sp_ready": "partial",
+  "learners": "Primary care trainees, clinical officers"
+ },
+ {
+  "id": "ledwani-2024-chronic-elephantiasis-india",
+  "title": "A case of chronic elephantiasis",
+  "source_id": "pamj",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11068468/",
+  "year": 2024,
+  "authors": "Ledwani A, Karnan A",
+  "conditions": [
+   "lymphatic-filariasis"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Medical students, nurses",
+  "license": "CC BY 4.0",
+  "brief": "A 72-year-old man in India has had left leg swelling for 30 years and now has 15 days of pain, burning and trouble walking, with thick dark skin and ulcers that do not heal. Learners describe advanced lymphedema from a short image case and plan skin, wound and infection care.",
+  "sp_ready": "partial",
+  "learners": "Medical students, nurses"
+ },
+ {
+  "id": "dalugama-2020-hantavirus-paddy-farmer-sri-lanka",
+  "title": "Atypical case of hantavirus infection in Sri Lanka mimicking leptospirosis: a case report",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7301464/",
+  "year": 2020,
+  "authors": "Dalugama C, et al.",
+  "conditions": [
+   "hantavirus",
+   "acute-kidney-injury",
+   "sepsis"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY 4.0",
+  "brief": "A 36-year-old paddy farmer in Kandy, Sri Lanka, has 3 days of high fever and severe muscle pain, then breathlessness, and has passed no urine for 12 hours; he arrives in shock with jaundice and red eyes. Learners resuscitate a farmer with fever and kidney failure and keep hantavirus in mind when the picture looks like leptospirosis.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "liu-2026-seoul-hantavirus-mimics-pancreatitis-china",
+  "title": "Case Report: Hemorrhagic fever with renal syndrome caused by Seoul orthohantavirus mimicking severe acute pancreatitis: dynamic imaging evolution and pathogen confirmation by mNGS",
+  "source_id": "frontiers-medicine",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13751596/",
+  "year": 2026,
+  "authors": "Liu X, Song L",
+  "conditions": [
+   "hantavirus",
+   "acute-kidney-injury",
+   "pancreatitis"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents",
+  "license": "CC BY",
+  "brief": "A 33-year-old man in Guangzhou, China, has a week of fever, vomiting, watery diarrhea and upper abdominal tenderness, with low platelets and kidney injury. Learners question a first diagnosis of pancreatitis and ask about rodent exposure.",
+  "sp_ready": "partial",
+  "learners": "Residents"
+ },
+ {
+  "id": "pattiyakumbura-2024-hantavirus-student-sri-lanka",
+  "title": "Hantavirus infection in central Sri Lanka - an unusual clinical presentation: a case report",
+  "source_id": "pmc",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11083485/",
+  "year": 2024,
+  "authors": "Pattiyakumbura TT, et al.",
+  "conditions": [
+   "hantavirus",
+   "lower-respiratory-infection"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0 (Access Microbiology)",
+  "brief": "A 21-year-old woman in central Sri Lanka has 5 days of fever, joint and muscle pain and breathlessness after a visit to a paddy field, with fast breathing and low oxygen. Learners give oxygen and fluids and take an exposure history that points to a rodent-borne infection.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "mudji-2019-sleeping-sickness-teacher-dr-congo",
+  "title": "The Flipside of Eradicating a Disease; Human African Trypanosomiasis in a Woman in Rural Democratic Republic of Congo: A Case Report",
+  "source_id": "tmid",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6958452/",
+  "year": 2019,
+  "authors": "Mudji J, et al.",
+  "conditions": [
+   "african-trypanosomiasis",
+   "malaria"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY 4.0",
+  "brief": "A 41-year-old teacher in rural Democratic Republic of the Congo has headache, then disturbed sleep, aggression, weight loss and tremor over 7 months, and two hospitals treated her for malaria. Learners recognize late-stage sleeping sickness when blood tests are negative and decide to do a lumbar puncture.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "paul-2014-east-african-trypanosomiasis-traveler-uganda",
+  "title": "Outcome of acute East African trypanosomiasis in a Polish traveller treated with pentamidine",
+  "source_id": "bmc-infect-dis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3941560/",
+  "year": 2014,
+  "authors": "Paul M, et al.",
+  "conditions": [
+   "african-trypanosomiasis",
+   "sepsis"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY 2.0",
+  "brief": "A 61-year-old man has a painful tsetse fly bite on his arm in Queen Elizabeth National Park, Uganda, then high fever, and by day 8 he has jaundice, small skin bleeds, a large liver and spleen and failing organs. Learners find the parasite on a blood smear and manage fast, severe sleeping sickness.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "wendt-2025-rhodesiense-trypanosomiasis-traveler-zimbabwe",
+  "title": "Notes from the Field: Rhodesiense Human African Trypanosomiasis (Sleeping Sickness) in a Traveler Returning from Zimbabwe - United States, August 2024",
+  "source_id": "cdc-mmwr",
+  "url": "https://www.cdc.gov/mmwr/volumes/74/wr/mm7409a3.htm",
+  "year": 2025,
+  "authors": "Wendt EM, et al.",
+  "conditions": [
+   "african-trypanosomiasis"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "Public domain (US government work)",
+  "brief": "A 57-year-old man has 2 days of fever and an ulcer on his thigh 2 weeks after a safari in the Zambezi Valley, Zimbabwe, and the parasite is seen on a blood smear taken for malaria. Learners link a skin sore and fever to a tsetse fly bite and prepare for fast worsening after treatment starts.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "mwanakasale-2014-trypanosomiasis-two-cases-zambia",
+  "title": "Clinical presentation of human African trypanosomiasis in Zambia is linked to the existence of strains of Trypanosoma brucei rhodesiense with varied virulence: two case reports",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3930019/",
+  "year": 2014,
+  "authors": "Mwanakasale V, et al.",
+  "conditions": [
+   "african-trypanosomiasis"
+  ],
+  "setting": "community",
+  "format": "case-report",
+  "learner": "Clinical officers, nurses, medical students",
+  "license": "CC BY 2.0",
+  "brief": "A 19-year-old woman in eastern Zambia has 2 years of daytime sleep, weight loss and headache, and a 16-year-old boy from the Luangwa valley has 3 weeks of fever and daytime sleep and can no longer talk or walk alone. Learners compare slow and fast forms of sleeping sickness and see how a blood film at a rural health center finds the parasite.",
+  "sp_ready": "partial",
+  "learners": "Clinical officers, nurses, medical students"
+ },
+ {
+  "id": "lodhia-2020-giant-hydatid-lung-cyst-tanzania",
+  "title": "Giant isolated hydatid lung cyst: two case reports",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585214/",
+  "year": 2020,
+  "authors": "Lodhia J, et al.",
+  "conditions": [
+   "hydatid-disease"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, surgical trainees",
+  "license": "CC BY 4.0",
+  "brief": "A 64-year-old Maasai herder in northern Tanzania has 3 years of chest pain, cough with blood-stained sputum and weight loss, and used herbs because he could not pay for care; a second patient from the same community is also described. Learners think beyond tuberculosis in a herder with a long cough and discuss the risks of surgery, because one patient died after the cyst leaked.",
+  "sp_ready": "partial",
+  "learners": "Residents, surgical trainees"
+ },
+ {
+  "id": "sinha-2026-pulmonary-hydatid-cyst-teen-india",
+  "title": "A Diagnostic Masquerader in a Tuberculosis-Endemic Region: A Case of an Isolated Complicated Pulmonary Hydatid Cyst in an Adolescent",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12962765/",
+  "year": 2026,
+  "authors": "Sinha S, et al.",
+  "conditions": [
+   "hydatid-disease",
+   "tuberculosis"
+  ],
+  "setting": "pediatric",
+  "format": "case-report",
+  "learner": "Pediatric trainees, medical students",
+  "license": "CC BY 4.0",
+  "brief": "A 15-year-old girl from a poor rural family in India has a year of cough and a month of sputum with streaks of blood, with no response to antibiotics. Learners widen the differential when a presumed tuberculosis picture does not fit and plan drug treatment and surgery.",
+  "sp_ready": "partial",
+  "learners": "Pediatric trainees, medical students"
+ },
+ {
+  "id": "aghajanzadeh-2021-ruptured-liver-hydatid-cyst-iran",
+  "title": "Intrabiliary and abdominal rupture of hepatic hydatid cyst leading to biliary obstruction, cholangitis, pancreatitis, peritonitis and septicemia: a case report",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8164221/",
+  "year": 2021,
+  "authors": "Aghajanzadeh M, et al.",
+  "conditions": [
+   "hydatid-disease",
+   "acute-abdomen",
+   "sepsis"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Surgical and emergency trainees",
+  "license": "CC BY 4.0",
+  "brief": "A 21-year-old man in Iran with two known liver cysts has 5 days of right upper abdominal pain, fever, jaundice and vomiting, and his whole abdomen is tender. Learners assess an acute abdomen with jaundice and arrange urgent surgery.",
+  "sp_ready": "partial",
+  "learners": "Surgical and emergency trainees"
+ },
+ {
+  "id": "albano-2023-hepatosplenic-schistosomiasis-philippines",
+  "title": "Misdiagnosis of Hepatosplenic Schistosomiasis as Hepatic Tuberculosis: A Case Report",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9938962/",
+  "year": 2023,
+  "authors": "Albano JE, Ma-alat RBB",
+  "conditions": [
+   "schistosomiasis",
+   "tuberculosis",
+   "hepatitis"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 3.0",
+  "brief": "A 38-year-old housewife from Davao de Oro, Philippines, has had jaundice that comes and goes for 5 years and took 6 months of tuberculosis drugs for presumed liver tuberculosis. Learners question an old diagnosis, ask about fresh water contact and find a new hepatitis B infection as well.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "majangara-2021-urogenital-schistosomiasis-pelvic-pain-zimbabwe",
+  "title": "Concealed urogenital schistosomiasis causing chronic pelvic pain: A case report",
+  "source_id": "clinical-case-reports",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8077315/",
+  "year": 2021,
+  "authors": "Majangara Karaga R",
+  "conditions": [
+   "schistosomiasis"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Gynecology trainees, midwives",
+  "license": "CC BY 4.0",
+  "brief": "A woman seen in Harare, Zimbabwe, has chronic pelvic pain that is later shown to come from urogenital schistosomiasis. Learners keep this infection in mind for women from areas where it is common, so that they avoid treatments the patient does not need.",
+  "sp_ready": "partial",
+  "learners": "Gynecology trainees, midwives"
+ },
+ {
+  "id": "elkordy-2026-bladder-schistosomiasis-child",
+  "title": "Recurrent Hematuria Unmasking a Rare Case of Bladder Schistosomiasis in a Child Living in a Non-endemic Country: A Case Report",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12862501/",
+  "year": 2026,
+  "authors": "Elkordy HM, et al.",
+  "conditions": [
+   "schistosomiasis"
+  ],
+  "setting": "pediatric",
+  "format": "case-report",
+  "learner": "Pediatric trainees, medical students",
+  "license": "CC BY 4.0",
+  "brief": "An 11-year-old girl seen in the United Arab Emirates, whose family is from Kenya and visits there, has 6 months of painless blood in her urine. Learners take a travel and fresh water history, ask for urine microscopy for eggs and give weight-based treatment with follow-up.",
+  "sp_ready": "partial",
+  "learners": "Pediatric trainees, medical students"
+ },
+ {
+  "id": "carraturo-2025-urinary-schistosomiasis-migrant-teen",
+  "title": "Case Report: Uncommon presentation of Schistosoma haematobium infection in a migrant patient: diagnostic and therapeutic challenges",
+  "source_id": "frontiers-medicine",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12209300/",
+  "year": 2025,
+  "authors": "Carraturo F, et al.",
+  "conditions": [
+   "schistosomiasis"
+  ],
+  "setting": "pediatric",
+  "format": "case-report",
+  "learner": "Pediatric trainees, medical students",
+  "license": "CC BY",
+  "brief": "A 16-year-old boy from Mali, seen in Italy, has a month of visible blood in his urine and looks well, with a high eosinophil count and growths on the bladder wall on ultrasound. Learners ask where the patient grew up, look for eggs in the urine and treat before lasting bladder damage occurs.",
+  "sp_ready": "partial",
+  "learners": "Pediatric trainees, medical students"
+ },
+ {
+  "id": "chen-2016-fatal-yellow-fever-angola",
+  "title": "A fatal yellow fever virus infection in China: description and lessons",
+  "source_id": "pmc",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5141266/",
+  "year": 2016,
+  "authors": "Chen Z, et al.",
+  "conditions": [
+   "yellow-fever",
+   "acute-kidney-injury"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY 4.0 (Emerging Microbes & Infections)",
+  "brief": "A healthy 32-year-old man who worked in Luanda, Angola, and was not vaccinated has fever and chills, is admitted on day 3 and dies on day 9 with liver failure, kidney failure and bleeding. Learners follow daily test results through the phases of severe yellow fever and ask about vaccination.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "wouthuyzen-bakker-2017-yellow-fever-traveler-suriname",
+  "title": "Yellow fever in a traveller returning from Suriname to the Netherlands, March 2017",
+  "source_id": "pmc",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5356427/",
+  "year": 2017,
+  "authors": "Wouthuyzen-Bakker M, et al.",
+  "conditions": [
+   "yellow-fever"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0 (Eurosurveillance)",
+  "brief": "A woman in her late 20s who was not vaccinated returns to the Netherlands after 2 weeks in Suriname with rainforest day trips and has high fever, low white cells and platelets and severe liver injury. Learners take a travel and vaccine history and manage acute liver injury with confusion.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "newman-2017-fatal-yellow-fever-traveler-peru",
+  "title": "Notes from the Field: Fatal Yellow Fever in a Traveler Returning From Peru - New York, 2016",
+  "source_id": "cdc-mmwr",
+  "url": "https://www.cdc.gov/mmwr/volumes/66/wr/mm6634a5.htm",
+  "year": 2017,
+  "authors": "Newman AP, et al.",
+  "conditions": [
+   "yellow-fever",
+   "acute-kidney-injury"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "Public domain (US government work)",
+  "brief": "A 74-year-old man has fever, muscle pain and vomiting 3 days after a visit to the Amazon area of Peru, is treated there for another infection, and then has confusion, jaundice, kidney failure and bleeding. Learners read the test results of severe yellow fever and discuss vaccine advice before travel.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "isha-2018-paraquat-kidney-lung-bangladesh",
+  "title": "Paraquat induced acute kidney injury and lung fibrosis: a case report from Bangladesh",
+  "source_id": "pmc",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5975581/",
+  "year": 2018,
+  "authors": "Isha IT, et al.",
+  "conditions": [
+   "pesticide-poisoning",
+   "self-harm-suicide",
+   "acute-kidney-injury"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Emergency trainees, residents, medical students",
+  "license": "CC BY 4.0 (BMC Research Notes)",
+  "brief": "An 18-year-old man in Bangladesh drinks about 30 mL of the weed killer paraquat in a suicide attempt and is referred after a stomach washout, with normal vital signs and sores in his mouth. Learners manage early poisoning, follow kidney function and explain why breathing can fail two weeks later.",
+  "sp_ready": "partial",
+  "learners": "Emergency trainees, residents, medical students"
+ },
+ {
+  "id": "bereda-2022-organophosphate-poisoning-student-ethiopia",
+  "title": "Poisoning by Organophosphate Pesticides: A Case Report",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9630056/",
+  "year": 2022,
+  "authors": "Bereda G",
+  "conditions": [
+   "pesticide-poisoning",
+   "self-harm-suicide"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Emergency trainees, nurses, medical students",
+  "license": "CC BY",
+  "brief": "A 21-year-old university student in Ethiopia comes to the emergency department 2 hours after she swallowed a pesticide after a quarrel with her boyfriend, with vomiting, heavy saliva, sweating, trouble breathing and a low coma score. Learners recognize the signs of organophosphate poisoning, give oxygen and repeated atropine, and plan mental health follow-up.",
+  "sp_ready": "partial",
+  "learners": "Emergency trainees, nurses, medical students"
+ },
+ {
+  "id": "nyakarahuka-2017-marburg-radiographer-kampala-uganda",
+  "title": "Isolated Case of Marburg Virus Disease, Kampala, Uganda, 2014",
+  "source_id": "cdc-eid",
+  "url": "https://wwwnc.cdc.gov/eid/article/23/6/17-0047_article",
+  "year": 2017,
+  "authors": "Nyakarahuka L, et al.",
+  "conditions": [
+   "viral-hemorrhagic-fever",
+   "malaria"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Clinical officers, residents, nurses",
+  "license": "Public domain (US government work)",
+  "brief": "A 30-year-old hospital radiographer in Kampala, Uganda, falls ill, has a positive rapid test for malaria and gets worse on treatment, then bleeds from body openings and dies 11 days after his symptoms began. Learners keep a viral hemorrhagic fever in mind when a health worker with a positive malaria test does not improve, and practice isolation and contact tracing.",
+  "sp_ready": "partial",
+  "learners": "Clinical officers, residents, nurses"
+ },
+ {
+  "id": "petrosillo-2015-ebola-physician-sierra-leone",
+  "title": "Ebola virus disease complicated with viral interstitial pneumonia: a case report",
+  "source_id": "bmc-infect-dis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608352/",
+  "year": 2015,
+  "authors": "Petrosillo N, et al.",
+  "conditions": [
+   "viral-hemorrhagic-fever",
+   "lower-respiratory-infection"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY 4.0",
+  "brief": "A 50-year-old physician who worked in an Ebola treatment center in Sierra Leone has vomiting, diarrhea and low fever with a negative malaria test, then breathing failure; he recovers after 39 days in hospital. Learners use the day-by-day table of vital signs and fluid losses to plan supportive care.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "nicastri-2017-ebola-nurse-rhabdomyolysis-sierra-leone",
+  "title": "Acute rhabdomyolysis and delayed pericardial effusion in an Italian patient with Ebola virus disease: a case report",
+  "source_id": "bmc-infect-dis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5576302/",
+  "year": 2017,
+  "authors": "Nicastri E, et al.",
+  "conditions": [
+   "viral-hemorrhagic-fever"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents",
+  "license": "CC BY 4.0",
+  "brief": "A 37-year-old nurse infected in Sierra Leone is admitted 3 days after onset with high fever, muscle pain, red eyes and diarrhea, and later has fluid around the heart. Learners follow muscle injury and late complications in a patient who survives Ebola disease.",
+  "sp_ready": "partial",
+  "learners": "Residents"
+ },
+ {
+  "id": "igor-2026-bundibugyo-ebola-index-case-south-kivu-dr-congo",
+  "title": "Provincial Index Case of Bundibugyo Ebolavirus Disease in South Kivu Province, Democratic Republic of Congo, 2026: A Case Report",
+  "source_id": "viruses-mdpi",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808524/",
+  "year": 2026,
+  "authors": "Igor AB, et al.",
+  "conditions": [
+   "viral-hemorrhagic-fever",
+   "malaria"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Clinical officers, residents, nurses",
+  "license": "CC BY 4.0",
+  "brief": "A 26-year-old porter from a gold mining site in eastern Democratic Republic of the Congo travels home with fever and headache, is treated for severe malaria after a positive blood smear, then vomits blood, bleeds from the nose and dies; his wife and a caregiver are infected. Learners take a travel history, suspect Ebola disease when a patient with malaria starts to bleed, and protect staff and family.",
+  "sp_ready": "partial",
+  "learners": "Clinical officers, residents, nurses"
+ },
+ {
+  "id": "bulage-2024-sudan-virus-kampala-case-study-uganda",
+  "title": "Tracking Sudan virus in a concrete jungle: cases in Kampala City",
+  "source_id": "pamj",
+  "url": "https://www.panafrican-med-journal.com/content/series/48/1/4/full/",
+  "year": 2024,
+  "authors": "Bulage L, et al.",
+  "conditions": [
+   "viral-hemorrhagic-fever"
+  ],
+  "setting": "community",
+  "format": "case-report",
+  "learner": "Field epidemiology trainees, public health students and workers",
+  "license": "CC BY 4.0",
+  "brief": "A classroom case study in parts, with questions, on the 18 confirmed Sudan virus cases in Kampala, Uganda, during the 2022 outbreak. Learners practice the steps of a case investigation in a crowded city: find the source, list the contacts and decide who is at risk. It is a public health exercise with no patient script.",
+  "sp_ready": "partial",
+  "learners": "Field epidemiology trainees, public health students and workers"
+ },
+ {
+  "id": "komakech-2024-sudan-virus-super-spreading-uganda",
+  "title": "Sudan virus disease super-spreading, Uganda, 2022",
+  "source_id": "bmc-infect-dis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11112911/",
+  "year": 2024,
+  "authors": "Komakech A, et al.",
+  "conditions": [
+   "viral-hemorrhagic-fever"
+  ],
+  "setting": "community",
+  "format": "case-report",
+  "learner": "Public health trainees, clinical officers, nurses",
+  "license": "CC BY 4.0",
+  "brief": "Two men in Kassanda District, Uganda, a 33-year-old farmer and a 26-year-old butcher, catch Sudan virus from a sick health worker at a small clinic, visit several clinics and hospitals without isolation, and are linked to 51 more cases. Learners use the two illness stories to find the missed chances to suspect the disease, isolate the patient and protect staff, family and friends.",
+  "sp_ready": "partial",
+  "learners": "Public health trainees, clinical officers, nurses"
+ },
+ {
+  "id": "le-2025-malayan-pit-viper-bite-vietnam",
+  "title": "Molecular Mechanisms of Efficacy Variation in Antivenoms: Insights from a Malayan Pit Viper (Calloselasma rhodostoma) Bite in Vietnam",
+  "source_id": "tmid",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737782/",
+  "year": 2025,
+  "authors": "Le TQ, et al.",
+  "conditions": [
+   "snakebite"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Emergency trainees, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 22-year-old veterinarian in Hanoi, Vietnam, is bitten on the finger by a Malayan pit viper and arrives 1 hour later with normal vital signs and a small bruise; his clotting tests get worse and the antivenom arrives late. Learners repeat clotting tests after a viper bite and manage the wait for antivenom. The case is one part of a laboratory paper.",
+  "sp_ready": "partial",
+  "learners": "Emergency trainees, residents"
+ },
+ {
+  "id": "mekmangkonthong-2024-hidden-cobra-bite-child-thailand",
+  "title": "Unmasking the Hidden Culprit: A Coma Mimicry in a Child Bitten by Cobra",
+  "source_id": "pmc",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10791430/",
+  "year": 2024,
+  "authors": "Mekmangkonthong A, et al.",
+  "conditions": [
+   "snakebite",
+   "cardiac-arrest"
+  ],
+  "setting": "pediatric",
+  "format": "case-report",
+  "learner": "Pediatric and emergency trainees",
+  "license": "CC BY 4.0 (Case Reports in Pediatrics)",
+  "brief": "A healthy 2-year-old boy in Thailand cries out when his foot goes through a gap in the floor, and 30 minutes later he stops breathing and his heart stops; after resuscitation he looks brain dead. Learners think of a hidden snakebite in a child with sudden paralysis and see movement return after antivenom.",
+  "sp_ready": "partial",
+  "learners": "Pediatric and emergency trainees"
+ },
+ {
+  "id": "yuenyongviwat-2014-calcific-myonecrosis-snakebite-thailand",
+  "title": "Calcific myonecrosis following snake bite: a case report and review of the literature",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4086687/",
+  "year": 2014,
+  "authors": "Yuenyongviwat V, et al.",
+  "conditions": [
+   "snakebite"
+  ],
+  "setting": "outpatient",
+  "format": "case-report",
+  "learner": "Medical students, surgical trainees",
+  "license": "CC BY 2.0",
+  "brief": "A 66-year-old woman in southern Thailand has a leg mass that has grown for 10 years; a Malayan pit viper bit her at age 14, a traditional healer treated her, and she has had foot drop since then. Learners take a full history of an old untreated bite and see its late effects.",
+  "sp_ready": "partial",
+  "learners": "Medical students, surgical trainees"
+ },
+ {
+  "id": "ratnasamy-2016-amoebic-liver-abscess-farmer-sri-lanka",
+  "title": "Amoebic liver abscess: an unusual cause for a right iliac fossa mass: a case report",
+  "source_id": "bmc-infect-dis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5146851/",
+  "year": 2016,
+  "authors": "Ratnasamy V, et al.",
+  "conditions": [
+   "amebic-liver-abscess",
+   "substance-use-alcohol"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 63-year-old farmer in Jaffna, Sri Lanka, who drinks local alcohol every day has 3 weeks of poor appetite and weight loss, then 4 days of fever with shaking chills and right lower abdominal discomfort, with low blood pressure and a large tender liver. Learners examine the abdomen with care, start treatment and arrange drainage.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "salazar-2022-amebic-liver-abscess-pleural-effusion",
+  "title": "Amebic Liver Abscess Complicated With a Pleural Effusion: A Case Report",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9645086/",
+  "year": 2022,
+  "authors": "Salazar MS, et al.",
+  "conditions": [
+   "amebic-liver-abscess"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 3.0",
+  "brief": "A 35-year-old man from New Guinea comes to the emergency department with 5 days of sharp right upper abdominal pain that spreads to the shoulder, fever, vomiting and diarrhea, and his blood pressure falls later. Learners link shoulder tip pain to the liver, repeat a blood test that was first negative and manage fluid around the lungs.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "ali-2024-typhoid-encephalopathy-hlh-india",
+  "title": "A rare case of complicated typhoid fever presenting with secondary Hemophagocytic Lymphohistiocytosis",
+  "source_id": "omcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631300/",
+  "year": 2024,
+  "authors": "Ali MW, et al.",
+  "conditions": [
+   "typhoid"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 24-year-old man from a village with poor sanitation, seen in Kolkata, India, has 7 days of fever that climbs each day, confusion and left upper abdominal pain, with a slow pulse for his fever. Learners recognize typhoid with brain involvement, start antibiotics and watch for a rare blood complication.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "malik-2019-typhoid-gallbladder-perforation",
+  "title": "Gallbladder Perforation Secondary to Enteric Fever: An Interesting Case of Acute Abdomen",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6590853/",
+  "year": 2019,
+  "authors": "Malik MN, et al.",
+  "conditions": [
+   "typhoid",
+   "acute-abdomen"
+  ],
+  "setting": "emergency",
+  "format": "case-report",
+  "learner": "Medical students, surgical and medicine trainees",
+  "license": "CC BY 3.0",
+  "brief": "A 20-year-old man has 10 days of fever that climbs each day, then 6 days of abdominal pain, loose stools and vomiting, and arrives pale with a fast pulse and an acute abdomen. Learners resuscitate, recognize a surgical complication of typhoid and prepare the patient for the operating room.",
+  "sp_ready": "partial",
+  "learners": "Medical students, surgical and medicine trainees"
+ },
+ {
+  "id": "salih-2023-typhoid-farmer-lettuce-pakistan",
+  "title": "A Case Report of Enteric Fever Caused by Consumption of Lettuce",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10475318/",
+  "year": 2023,
+  "authors": "Salih N, et al.",
+  "conditions": [
+   "typhoid",
+   "diarrheal-disease"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, nurses",
+  "license": "CC BY",
+  "brief": "A 29-year-old farmer in Peshawar, Pakistan, is admitted with 2 weeks of high fever, abdominal pain, poor appetite, watery diarrhea and body aches. Learners take a food and water history, send a blood culture and counsel on safe handling of raw vegetables.",
+  "sp_ready": "partial",
+  "learners": "Medical students, nurses"
+ },
+ {
+  "id": "kc-2019-leprosy-fever-joint-pain-nepal",
+  "title": "Leprosy - eliminated and forgotten: a case report",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6717627/",
+  "year": 2019,
+  "authors": "K.C. SR, et al.",
+  "conditions": [
+   "leprosy"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 22-year-old man from the Terai region of Nepal has 2 weeks of fever, tiredness and joint pain with a red rash that does not itch, and a week in hospital brings no diagnosis. Learners examine the skin and nerves in a patient with fever and joint pain and keep leprosy in the differential.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
+ },
+ {
+  "id": "selvaraju-2026-leprosy-disability-family-cluster-india",
+  "title": "Grade 2 Disability in Leprosy in the Post-Elimination Era: A Case Report Highlighting Stigma and Programmatic Blind Spots",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13006927/",
+  "year": 2026,
+  "authors": "Selvaraju E",
+  "conditions": [
+   "leprosy"
+  ],
+  "setting": "community",
+  "format": "case-report",
+  "learner": "Primary care trainees, nurses, community health workers",
+  "license": "CC BY 4.0",
+  "brief": "A 35-year-old man in a rural district of Telangana, India, is on leprosy treatment and has a pale numb skin patch and visible disability, and members of his family are also affected. Learners practice a stigma-aware conversation, a check of household contacts and advice on care of hands and feet.",
+  "sp_ready": "partial",
+  "learners": "Primary care trainees, nurses, community health workers"
+ },
+ {
+  "id": "ghimire-2019-visceral-leishmaniasis-malaria-child-nepal",
+  "title": "A case report of visceral leishmaniasis and malaria co-infection with pancytopenia and splenomegaly - a diagnostic challenge",
+  "source_id": "bmc-infect-dis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794867/",
+  "year": 2019,
+  "authors": "Ghimire PG, et al.",
+  "conditions": [
+   "leishmaniasis",
+   "malaria",
+   "pediatric-fever"
+  ],
+  "setting": "pediatric",
+  "format": "case-report",
+  "learner": "Pediatric trainees, medical students",
+  "license": "CC BY 4.0",
+  "brief": "A 5-year-old child from the rural hills of Nepal has 3 months of high fever with chills and abdominal pain, a large liver and spleen and low blood counts, and local treatment did not help. Learners work up long fever with a big spleen and find two infections at the same time.",
+  "sp_ready": "partial",
+  "learners": "Pediatric trainees, medical students"
+ },
+ {
+  "id": "mohammed-2021-atypical-visceral-leishmaniasis-ethiopia",
+  "title": "Case Report: Atypical Presentation of Visceral Leishmaniasis: Two Cases from Northwest Ethiopia",
+  "source_id": "ajtmh-images",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8176479/",
+  "year": 2021,
+  "authors": "Mohammed R, et al.",
+  "conditions": [
+   "leishmaniasis"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY",
+  "brief": "Two men are treated at a leishmaniasis center in Gondar, Ethiopia; the first has a month of high fever that comes and goes, poor appetite, weight loss and a scrotal swelling for a year. Learners think of visceral leishmaniasis when it shows in an unusual body site and follow 2 months of combined treatment.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "henke-2021-visceral-leishmaniasis-late-tanzania",
+  "title": "Skin maculae, chronic diarrhea, cachexia, and splenomegaly - Late presentation of the first autochthonous case of visceral leishmaniasis in Tanzania",
+  "source_id": "plos-ntd",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808674/",
+  "year": 2021,
+  "authors": "Henke O, et al.",
+  "conditions": [
+   "leishmaniasis",
+   "diarrheal-disease"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Residents, clinical officers",
+  "license": "CC BY",
+  "brief": "A 20-year-old man from Simanjiro district in northern Tanzania has had a large spleen, tiredness, severe weight loss and skin patches for 3 years, and now has watery diarrhea; the rapid test is negative and he dies on day 4 of treatment. Learners learn the limits of a rapid test and when to ask for a bone marrow sample.",
+  "sp_ready": "partial",
+  "learners": "Residents, clinical officers"
+ },
+ {
+  "id": "ayisi-boateng-2023-severe-malaria-covid-child-ghana",
+  "title": "Two cases of COVID-19 presenting with severe malaria: a clinical challenge (case report)",
+  "source_id": "pamj",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10182374/",
+  "year": 2023,
+  "authors": "Ayisi-Boateng NK, et al.",
+  "conditions": [
+   "malaria",
+   "pediatric-fever"
+  ],
+  "setting": "pediatric",
+  "format": "case-report",
+  "learner": "Pediatric trainees, nurses, clinical officers",
+  "license": "CC BY 4.0",
+  "brief": "A 6-year-old boy in Kumasi, Ghana, has 2 days of upper abdominal pain, chest pain, fever and vomiting and is restless and pale; on day 2 he has a fever of 40.1 °C, shaking chills and a lower coma score. Learners give weight-based artesunate and recheck a child with severe malaria; a second patient is in the same article.",
+  "sp_ready": "partial",
+  "learners": "Pediatric trainees, nurses, clinical officers"
+ },
+ {
+  "id": "brebnor-des-isles-2021-blackwater-fever-pregnancy",
+  "title": "Blackwater Fever in Pregnancy With Severe Falciparum Malaria: A Case of Imported Malaria From Nigeria to the United Kingdom During the COVID-19 Pandemic",
+  "source_id": "cureus",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8649980/",
+  "year": 2021,
+  "authors": "Brebnor Des Isles C, et al.",
+  "conditions": [
+   "malaria",
+   "pregnancy-prenatal-care"
+  ],
+  "setting": "obstetric",
+  "format": "case-report",
+  "learner": "Obstetric and medicine trainees, midwives",
+  "license": "CC BY 3.0",
+  "brief": "A 28-year-old woman at 32 weeks of her first pregnancy, infected in Nigeria and seen in the United Kingdom, has 5 days of pelvic pain, tiredness and fever, then dark urine, with a fast pulse. Learners test for malaria in a pregnant woman with fever and manage severe malaria with care for mother and baby.",
+  "sp_ready": "partial",
+  "learners": "Obstetric and medicine trainees, midwives"
+ },
+ {
+  "id": "moulton-2016-dengue-shock-three-boys-thailand",
+  "title": "State-of-the-art monitoring in treatment of dengue shock syndrome: a case series",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4995799/",
+  "year": 2016,
+  "authors": "Moulton SL, et al.",
+  "conditions": [
+   "dengue",
+   "pediatric-fever"
+  ],
+  "setting": "pediatric",
+  "format": "case-report",
+  "learner": "Pediatric trainees, nurses",
+  "license": "CC BY 4.0",
+  "brief": "Three boys aged 7, 7 and 9 are treated for dengue shock at a children's hospital in Bangkok, Thailand, each with daily blood counts, pulse pressure and fluids given. Learners use the daily numbers of one boy to practice fluid decisions in the critical phase; the article also tests a monitoring device.",
+  "sp_ready": "partial",
+  "learners": "Pediatric trainees, nurses"
+ },
+ {
+  "id": "pradeep-2023-dengue-hemorrhagic-fever-hlh-sri-lanka",
+  "title": "Hemophagocytic lymphohistiocytosis as a rare complication of dengue haemorrhagic fever: a case report",
+  "source_id": "jmcr",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234019/",
+  "year": 2023,
+  "authors": "Pradeep C, et al.",
+  "conditions": [
+   "dengue"
+  ],
+  "setting": "inpatient",
+  "format": "case-report",
+  "learner": "Medical students, residents",
+  "license": "CC BY 4.0",
+  "brief": "A 17-year-old boy in Sri Lanka has 4 days of high fever, vomiting, watery diarrhea, headache, eye pain and joint and muscle pain, with a stable pulse and blood pressure at first. Learners monitor for the critical phase and act when fever and low blood counts continue longer than expected.",
+  "sp_ready": "partial",
+  "learners": "Medical students, residents"
  }
 ]

@@ -1133,5 +1133,195 @@
    "rheumatic-heart-disease"
   ],
   "brief": "Free accredited e-learning on recognizing acute rheumatic fever, penicillin prophylaxis and RHD in pregnancy."
+ },
+ {
+  "id": "cdc-eid",
+  "name": "Emerging Infectious Diseases (case reports)",
+  "publisher": "US Centers for Disease Control and Prevention",
+  "url": "https://wwwnc.cdc.gov/eid/",
+  "type": "journal",
+  "access": "open",
+  "license": "Public domain (US government work)",
+  "sp_ready": "partial",
+  "trust_note": "Peer-reviewed monthly CDC journal. Its copyright page says text, figures, tables and photos are in the public domain and asks for a citation (read on the journal site, 9 December 2026). Reports are short and often cover rare diseases.",
+  "best_for": [
+   "viral-hemorrhagic-fever"
+  ],
+  "brief": "Free CDC journal with short case reports and outbreak reports on infectious and tropical diseases from all regions. All content is in the public domain."
+ },
+ {
+  "id": "cdc-mmwr",
+  "name": "Morbidity and Mortality Weekly Report (MMWR): Notes from the Field and case reports",
+  "publisher": "US Centers for Disease Control and Prevention",
+  "url": "https://www.cdc.gov/mmwr/",
+  "type": "journal",
+  "access": "open",
+  "license": "Public domain (US government work)",
+  "sp_ready": "partial",
+  "trust_note": "Official CDC weekly report. The About page says all material in the MMWR series is in the public domain (read on the CDC site, 9 December 2026). The reports are public health narratives, so bedside detail is thin.",
+  "best_for": [
+   "african-trypanosomiasis",
+   "yellow-fever"
+  ],
+  "brief": "Weekly CDC reports with short patient and outbreak narratives. Use them as a starting point for a patient linked to an outbreak or to travel."
+ },
+ {
+  "id": "cdc-dpdx",
+  "name": "DPDx monthly case studies (parasitic disease diagnosis)",
+  "publisher": "US Centers for Disease Control and Prevention, Division of Parasitic Diseases and Malaria",
+  "url": "https://www.cdc.gov/dpdx/training.html",
+  "type": "guideline-training",
+  "access": "open",
+  "license": "Public domain (US government work)",
+  "sp_ready": "no",
+  "trust_note": "CDC laboratory training site. CDC web content is in the public domain and may be used with credit (CDC agency materials page, read 9 December 2026). The year pages for 2005 to 2020 load; later years were not found.",
+  "best_for": [
+   "malaria",
+   "schistosomiasis",
+   "lymphatic-filariasis"
+  ],
+  "brief": "Two short cases a month, each with a brief history, travel details, specimen images, a question and the answer. Good for the laboratory step of a parasitic disease case."
+ },
+ {
+  "id": "pamj-clinical-medicine",
+  "name": "PAMJ Clinical Medicine",
+  "publisher": "Pan African Medical Journal",
+  "url": "https://www.clinical-medicine.panafrican-med-journal.com/",
+  "type": "journal",
+  "access": "open",
+  "license": "CC BY 4.0",
+  "sp_ready": "partial",
+  "trust_note": "Peer-reviewed sister journal of the Pan African Medical Journal for case reports and clinical images. Its copyright page states Creative Commons Attribution 4.0 International (read on the journal site, 9 December 2026).",
+  "best_for": [
+   "malaria",
+   "tuberculosis",
+   "maternal-conditions"
+  ],
+  "brief": "Open access journal of case reports and clinical images from African hospitals, including many Francophone and East African sites. Cases are brief and locally set."
+ },
+ {
+  "id": "who-vaw-curriculum",
+  "name": "Caring for women subjected to violence: a WHO curriculum for training health-care providers (revised edition, 2021)",
+  "publisher": "WHO",
+  "url": "https://www.who.int/publications/i/item/9789240039803",
+  "type": "course",
+  "access": "open",
+  "license": "CC BY-NC-SA 3.0 IGO",
+  "sp_ready": "partial",
+  "trust_note": "WHO curriculum with 17 sessions, handouts, exercise resources and slides. The publication page states CC BY-NC-SA 3.0 IGO (read on the WHO site, 9 December 2026). Adapted versions must stay non-commercial and under the same license.",
+  "best_for": [
+   "interpersonal-violence"
+  ],
+  "brief": "Facilitator guide with exercises and role play material on first-line support for women who have had partner violence or sexual violence. Written for low-resource settings."
+ },
+ {
+  "id": "who-iycf-course",
+  "name": "Infant and young child feeding counselling: an integrated course (second edition, 2021)",
+  "publisher": "WHO and UNICEF",
+  "url": "https://www.who.int/publications/i/item/9789240032828",
+  "type": "course",
+  "access": "open",
+  "license": "CC BY-NC-SA 3.0 IGO",
+  "sp_ready": "partial",
+  "trust_note": "WHO course with 79 sessions in 8 modules, a trainer guide, a participant manual and 24 counselling cards. The publication page states CC BY-NC-SA 3.0 IGO (read on the WHO site, 9 December 2026).",
+  "best_for": [
+   "malnutrition",
+   "hiv-aids"
+  ],
+  "brief": "Counselling stories and practical exercises on breastfeeding, complementary feeding, growth and feeding when the mother has HIV. The stories suit short counselling role-plays."
+ },
+ {
+  "id": "tmid",
+  "name": "Tropical Medicine and Infectious Disease (case reports)",
+  "publisher": "MDPI",
+  "url": "https://www.mdpi.com/journal/tropicalmed",
+  "type": "journal",
+  "access": "open",
+  "license": "CC BY 4.0",
+  "sp_ready": "partial",
+  "trust_note": "Peer-reviewed open access journal. Each article page carries the CC BY 4.0 statement (read on the article pages of the cases listed here, 9 December 2026).",
+  "best_for": [
+   "african-trypanosomiasis",
+   "snakebite"
+  ],
+  "brief": "Open access tropical medicine journal with detailed case reports from African and Asian hospitals, including full vital signs, tests and treatment."
+ },
+ {
+  "id": "viruses-mdpi",
+  "name": "Viruses (case reports)",
+  "publisher": "MDPI",
+  "url": "https://www.mdpi.com/journal/viruses",
+  "type": "journal",
+  "access": "open",
+  "license": "CC BY 4.0",
+  "sp_ready": "partial",
+  "trust_note": "Peer-reviewed open access virology journal. The CC BY 4.0 statement of the case listed here was read in its PubMed Central record on 9 December 2026; the journal page was not opened.",
+  "best_for": [
+   "viral-hemorrhagic-fever"
+  ],
+  "brief": "Open access virology journal. It publishes some clinical case reports from outbreaks, including Ebola disease."
+ },
+ {
+  "id": "infect-dis-rep",
+  "name": "Infectious Disease Reports",
+  "publisher": "MDPI",
+  "url": "https://www.mdpi.com/journal/idr",
+  "type": "journal",
+  "access": "open",
+  "license": "CC BY",
+  "sp_ready": "partial",
+  "trust_note": "Peer-reviewed open access journal. Europe PMC tags the case listed here as CC BY (read 10 December 2026); the journal page was not opened.",
+  "best_for": [
+   "neurocysticercosis"
+  ],
+  "brief": "Open access infectious disease journal with case reports, some from rural district hospitals in Africa."
+ },
+ {
+  "id": "frontiers-medicine",
+  "name": "Frontiers in Medicine (case reports)",
+  "publisher": "Frontiers Media",
+  "url": "https://www.frontiersin.org/journals/medicine",
+  "type": "journal",
+  "access": "open",
+  "license": "CC BY",
+  "sp_ready": "partial",
+  "trust_note": "Peer-reviewed open access journal. Each article page carries the Creative Commons Attribution License (CC BY) statement (read on an article page, 9 December 2026). Many cases use advanced imaging and tests.",
+  "best_for": [
+   "hantavirus",
+   "schistosomiasis"
+  ],
+  "brief": "Large open access medical journal with a case report section. Cases are detailed but often come from well-equipped hospitals."
+ },
+ {
+  "id": "omcr",
+  "name": "Oxford Medical Case Reports",
+  "publisher": "Oxford University Press",
+  "url": "https://academic.oup.com/omcr",
+  "type": "journal",
+  "access": "open",
+  "license": "CC BY or CC BY-NC (varies by article)",
+  "sp_ready": "partial",
+  "trust_note": "Peer-reviewed case report journal. The license is set per article: the Directory of Open Access Journals lists CC BY and CC BY-NC. The case listed here states CC BY 4.0 on its article page (read 9 December 2026). Check each article.",
+  "best_for": [
+   "typhoid"
+  ],
+  "brief": "Open access journal of case reports from all specialties and regions. Use only the articles marked CC BY if you plan to adapt a case."
+ },
+ {
+  "id": "jnma",
+  "name": "Journal of Nepal Medical Association (case reports)",
+  "publisher": "Nepal Medical Association",
+  "url": "https://www.jnma.com.np/",
+  "type": "journal",
+  "access": "open",
+  "license": "CC BY 4.0 (Directory of Open Access Journals record)",
+  "sp_ready": "partial",
+  "trust_note": "Peer-reviewed general medical journal from Nepal with a regular case report section. The license comes from the journal's record in the Directory of Open Access Journals (read 10 December 2026) because the journal site showed a bot check. Confirm the license on the article before reuse. No case from this journal is listed yet.",
+  "best_for": [
+   "typhoid",
+   "snakebite",
+   "pesticide-poisoning"
+  ],
+  "brief": "Open access Nepali journal with case reports on infection, obstetrics, pediatrics, surgery and poisoning. A source of cases set in South Asian district hospitals."
  }
 ]
